@@ -1,3 +1,105 @@
+2026-cpc:
+  tags: [stellarator]
+  abstract: |
+    We introduce a CUDA-Accelerated Timestepper for Alpha Particles
+    Using Local Tricubics (CATAPULT) for use in Monte Carlo calculations
+    of alpha particle confinement in stellarators. Our GPU
+    implementation is significantly faster than CPU-parallelized
+    implementations of the same field representation such as SIMSOPT,
+    and handles both equilibrium magnetic fields and Shear Alfven
+    Waves. We test our implementation on several example stellarators to
+    exhibit both the speed and correctness of our code. The source code
+    is included in the firm3d Python package.
+
+2026-dagstuhl:
+  abstract: |
+    Reduced and mixed precision have moved from a niche optimization
+    to a central design axis in scientific computing and engineering,
+    driven by energy constraints, heterogeneous accelerators, and the
+    convergence of simulation and machine learning. This paper organizes
+    the landscape around seven coupled themes---number formats,
+    floating-point emulation, emerging architectures, hardware/software
+    co-design, relation to other approximations, software design, and
+    precision as a multilevel resource ---and, for each theme,
+    synthesizes the state of the art, future directions, and open
+    questions. We emphasize \emph{energy per trusted solution} as the
+    core objective, and we frame \say{recklessly responsible} computing
+    as a pragmatic doctrine: exploit low precision aggressively, but
+    with systematic detection, escalation, and certification pathways.
+
+2026-tog:
+  tags: [stellarator]
+  abstract: |
+    Neutron transport simulation plays a central role in nuclear
+    engineering, yet its inverse problems—such as shielding design and
+    sensitivity analysis—remain extremely challenging. The governing
+    transport equation shares a common mathematical foundation with the
+    volume rendering equation used for participating media in computer
+    graphics. Recent advances in differentiable rendering have
+    demonstrated that inverse problems—such as recovering scene
+    properties from observations—can be efficiently solved through
+    gradient-based optimization, where the gradients are estimated
+    through Monte Carlo methods.
+
+    Inspired by these developments, we extend differentiable rendering
+    techniques to neutron transport problems, enabling inverse design
+    and sensitivity analysis in nuclear systems. To adapt these
+    methods to the neutron transport problem, we generalize the
+    automatic differentiation of Monte Carlo light transport
+    simulation to multi-energy neutron transport; propose a new
+    simplified way to handle moving geometric discontinuities; and
+    propose new estimators for derivatives of volume integrals. We
+    demonstrate the effectiveness of the proposed framework on several
+    model inverse problems, including gradient-based optimization of
+    multi-group neutron moderation, sensitivity analysis of material
+    properties, and diagnostic sensor shape optimization. These
+    results show that differentiable Monte Carlo neutron transport can
+    support optimization and analysis tasks, opening new opportunities
+    for inverse design in nuclear shielding and related applications.
+
+2026-siggraph:
+  tags: [stellarator]
+  abstract: |
+    Walk on Spheres algorithms leverage properties of Brownian Motion
+    to create Monte Carlo estimates of solutions to elliptic partial
+    differential equations. We propose a new caching strategy that
+    leverages the continuity of paths of Brownian Motion. Until
+    recently, estimates were constructed pointwise and did not use the
+    relationship between solutions at nearby points within a domain. In
+    the case of Laplace’s equation with Dirichlet boundary conditions,
+    our algorithm has improved asymptotic runtime compared to previous
+    approaches. Our results are achieved by information reuse from a
+    cache of fixed size. We also provide bounds on the performance of
+    our algorithm and demonstrate our approach on example problems of
+    increasing complexity.
+
+2025-icml:
+  tags: [graphics, gp]
+  abstract: |
+    Poisson Surface Reconstruction is a widely-used algorithm for
+    reconstructing a surface from an oriented point cloud. To facilitate
+    applications where only partial surface information is available, or
+    scanning is performed sequentially, a recent line of work proposes
+    to incorporate uncertainty into the reconstructed surface via
+    Gaussian process models. The resulting algorithms first perform
+    Gaussian process interpolation, then solve a set of volumetric
+    partial differential equations globally in space, resulting in a
+    computationally expensive two-stage procedure. In this work, we
+    apply recently-developed techniques from geometric Gaussian
+    processes to combine interpolation and surface reconstruction into a
+    single stage, requiring only one linear solve per sample. The
+    resulting reconstructed surface samples can be queried locally in
+    space, without the use of problem-dependent volumetric meshes or
+    grids. These capabilities enable one to (a) perform probabilistic
+    collision detection locally around the region of interest, (b)
+    perform ray casting without evaluating points not on the ray's
+    trajectory, and (c) perform next-view planning on a per-ray
+    basis. They also do not requiring one to approximate kernel matrix
+    inverses with diagonal matrices as part of intermediate
+    computations, unlike prior methods. Results show that our approach
+    provides a cleaner, more-principled, and more-flexible stochastic
+    surface reconstruction pipeline.
+
 2025-jpp:
   tags: [stellarator]
   abstract: |
@@ -38,7 +140,7 @@
     categorical semantics, where every Bean program denotes a triple
     of related transformations that together satisfy a backward error
     guarantee.
-    
+
     To illustrate Bean's potential as a practical tool for automated
     backward error analysis, we implement a variety of standard
     algorithms from numerical linear algebra in Bean, establishing
@@ -95,7 +197,7 @@
     that a weighted Birkhoff average can be used to accelerate the
     convergence, resulting in a useful method for categorizing
     trajectories.
-    
+
     In this paper, we show how a modified version the reduced rank
     extrapolation method (named Birkhoff RRE) can also be used to find
     optimal weights for the weighted average with a single linear
@@ -372,7 +474,7 @@
     are tested. In comparisons with two other algorithms, SCE-UA and
     APPSPACK, asynchronous SO-AET-k shows significantly better
     performance in terms of both efficiency and robustness.
-  
+
 2021-neurips:
   tags: [gp]
   abstract: |
@@ -427,7 +529,7 @@
     and efficiency, and even achieves similar accuracy comparing to the
     state-of-the-art non-streaming local community detection methods
     that use static and complete graphs.
-  
+
 2021-surveillance:
   tags: [gp]
   abstract: |
@@ -620,7 +722,7 @@
     demonstrate the power of Rectified Anchor Word algorithm in
     various real datasets, providing a complete guide to practical
     correlated topic modeling.
-  
+
 2019-pysot:
   tags: [gp, opt, la-sw]
   abstract: |
@@ -681,8 +783,8 @@
     overall distribution of eigenvalues - the spectral density - is largely
     limited to simple random graph models. The interior of the spectrum of
     real-world graphs remains largely unexplored, difficult to compute and to
-    interpret. 
-    
+    interpret.
+
     In this paper, we delve into the heart of spectral densities of real-world
     graphs. We borrow tools developed in condensed matter physics, and add
     novel adaptations to handle the spectral signatures of common graph motifs.
