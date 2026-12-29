@@ -25,12 +25,12 @@ active:
 # Info for courses appearing on front page
 current:
   -
-    semester: F26
-    course: cs4414
+    semester: S27
+    course: cs6241
     where: cornell
-    url: https://www.cs.cornell.edu/courses/cs4414/2026fa/
+    url: https://www.cs.cornell.edu/courses/cs6241/2027sp/
     logistics: |
-      TR 2:55-2:10 in Baker Laboratory 200.
+      TR 2:55-2:10 in Olin Hall 145
   -
     course: scan
     where: cornell
@@ -54,6 +54,11 @@ current:
 
 # Record of past courses
 previous:
+  -
+    semester: F26
+    course: cs4414
+    where: cornell
+    url: https://www.cs.cornell.edu/courses/cs4414/2026fa/
   -
     semester: S26
     course: cs4220

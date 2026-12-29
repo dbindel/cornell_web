@@ -201,7 +201,7 @@
   date: 2023-09-18
   text: "Simons-CIEMAT Joint Meeting on Stellarator Turbulence Optimization"
   url: http://fusionsites.ciemat.es/stellarator-optimization-madrid-2023/programme/
-- 
+-
   date: 2023-12-04
   text: "Simons Hidden Symmetries and Fusion Energy Collaboration Australian Retreat"
   url: https://maths.anu.edu.au/news-events/events/simons-hidden-symmetries-and-fusion-energy-collaboration-australian-retreat
@@ -295,7 +295,33 @@
 -
   date: 2026-03-20
   text: Talk at Colorado School of Mines
+  url: https://ams.mines.edu/colloquia/
 -
   date: 2026-03-23
   text: DOE meeting
-
+-
+  date: 2026-09-14
+  text: Princeton PACM Colloquium
+  url: https://www.pacm.princeton.edu/events/learning-magnetic-field-structure-trajectories
+-
+  date: 2026-10-15
+  text: Simons MPS Annual Meeting
+  url: https://www.simonsfoundation.org/events/mps-annual-meeting-2026/
+-
+  date: 2026-02-22
+  text: SIAM CSE
+  url: https://www.siam.org/conferences-events/siam-conferences/cse27/
+-
+  date: 2026-04-05
+  text: Simons/HiFiStell annual meeting
+-
+  date: 2026-04-07
+  text: Simons Pivot Meeting
+-
+  date: 2026-05-17
+  text: ICERM Workshop on Numerical Linear Algebra in the Age of AI
+  url: https://icerm.brown.edu/program/topical_workshop/tw-27-eai
+-
+  date: 2026-05-24
+  text: SIAM Applied Linear Algebra
+  url: https://www.siam.org/conferences-events/siam-conferences/la27/
