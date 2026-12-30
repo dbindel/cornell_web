@@ -3,7 +3,7 @@
   when: [2014]
 -
   what: ACM Transactions on Mathematical Software
-  when: [2013, 2014, 2015, 2016, 2017, 2020, 2021]
+  when: [2013, 2014, 2015, 2016, 2017, 2020, 2021, 2026]
 -
   what: American Mathematical Monthly
   when: [2015]
@@ -15,7 +15,7 @@
   when: [2016]
 -
   what: SIAM Journal on Matrix Analysis
-  when: [2005, 2006, 2007, 2008, 2009, 2012, 2014, 2015, 2018, 2019]
+  when: [2005, 2006, 2007, 2008, 2009, 2012, 2014, 2015, 2018, 2019, 2026]
 -
   what: SIAM Journal on Multiscale Modeling and Simulation
   when: [2012]
@@ -25,6 +25,9 @@
 -
   what: SIAM Journal on Mathematics of Data Science
   when: [2025]
+-
+  what: SIAM Review
+  when: [2026]
 -
   what: IEEE Sensors
   when: [2014]
@@ -51,13 +54,19 @@
   when: [2018, 2019]
 -
   what: IMA Journal of Numerical Analysis
-  when: [2025]
+  when: [2025, 2026]
 -
   what: International Journal of Computer Mathematics
   when: [2012]
 -
   what: International Journal of Solids and Structures
   when: [2015]
+-
+  what: International Journal of Numerical Methods in Engineering
+  when: [2026]
+-
+  what: International Journal of Numerical Methods in Fluids
+  when: [2026]
 -
   what: Journal of Applied Mechanics
   when: [2007]
@@ -81,7 +90,7 @@
   when: [2016]
 -
   what: Journal of Plasma Physics
-  when: [2024,2025]
+  when: [2024, 2025, 2026]
 -
   what: "Journal of Physics A: Mathematical and Theoretical"
   when: [2007]
@@ -91,7 +100,7 @@
          2022, 2025]
 -
   what: Linear and Multilinear Algebra
-  when: [2025]
+  when: [2025, 2026]
 -
   what: Mathematics of Computation
   when: [2007]
@@ -104,7 +113,7 @@
 -
   what: Numerical Linear Algebra with Applications
   when: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019,
-         2021, 2022, 2023, 2024, 2025]
+         2021, 2022, 2023, 2024, 2025, 2026]
 -
   what: Numerische Mathematik
   when: [2009, 2011]
@@ -122,7 +131,7 @@
   when: [2024,2025]
 -
   what: PRX Energy
-  when: [2024]
+  when: [2024, 2026]
 -
   what: IEEE ARITH conference
   when: [2004]

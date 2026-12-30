@@ -192,11 +192,32 @@ phd:
 masters:
   -
     degree: meng
+    first: Nathan
+    last: Xing
+    field: Computer Science
+    where: cornell
+    current: true
+    proj:
+      title: High-order quadrature for nonsmooth integrands
+      when: 2026
+  -
+    degree: meng
+    first: Zijian
+    last: Zhu
+    field: Computer Science
+    where: cornell
+    current: true
+    proj:
+      title: Rust Optimization with Asynchonous Parallelism
+      when: 2026
+  -
+    degree: meng
     first: Daniel
     last: Cao
     field: Computer Science
     where: cornell
     current: false
+    grad: 2026
     proj:
       title: Precorrected FFTs for Kernels
       when: 2025
@@ -206,6 +227,7 @@ masters:
     field: Computer Science
     where: cornell
     current: false
+    grad: 2026
     proj:
       title: Preconditioned RBFs with clustered centers
       when: 2025
@@ -215,6 +237,7 @@ masters:
     field: Computer Science
     where: cornell
     current: false
+    grad: 2026
     proj:
       title: Preconditioned RBFs with clustered centers
       when: 2025
@@ -224,6 +247,7 @@ masters:
     field: Computer Science
     where: cornell
     current: false
+    grad: 2026
     proj:
       title: Mesh-free methods for anisotropic diffusion
       when: 2025
@@ -672,6 +696,47 @@ masters:
 
 ugrad:
   -
+    first: Zekey
+    last: Huang
+    current: true
+    proj: Rust Optimization with Asynchonous Parallelism
+  -
+    first: Trisha
+    last: Nandakumar
+    current: true
+    proj: Rust Optimization with Asynchronous Parallelism
+  -
+    first: Neha
+    last: Sudarshan
+    current: true
+    proj: Rust Optimization with Asynchronous Parallelism
+  -
+    first: Arnav
+    last: Tevatia
+    current: false
+    proj: Rust Optimization with Asynchonous Parallelism
+  -
+    first: Eric
+    last: Shi
+    when: 2026
+    where: cornell
+    current: true
+    proj: Adjoints and error analysis
+  -
+    first: Sucheer
+    last: Maddury
+    when: 2026
+    where: cornell
+    current: true
+    proj: Fast Monte Carlo transport for alphas and neutrons
+  -
+    first: Patrick
+    last: Yang
+    when: 2026
+    where: cornell
+    current: false
+    proj: Stability in RL algorithms
+  -
     first: Julian
     last: Menke
     when: 2025
@@ -926,11 +991,6 @@ committees:
     last: Bellavita
     first: Julian
     field: Computer Science
-  -
-    degree: phd
-    last: Botvinivk-Greenhouse
-    first: Jonah
-    field: Applied Math
   -
     degree: phd
     last: Buathong

@@ -4,6 +4,16 @@
   what: Scientific committee, Householder XXIII Meeting
   type: [external]
 -
+  when: 2027
+  what: UAI 2027
+  role: Area Chair
+  type: [external]
+-
+  when: 2027
+  what: ICML 2027
+  role: Area Chair
+  type: [external]
+-
   when: 2026
   what: CS AI and the Future of Education committee
   role: Committee member
@@ -12,6 +22,12 @@
   when: 2026
   what: NeurIPS 2026
   role: Area Chair
+  type: [external]
+-
+  when: 2026
+  until: present
+  what: DOE CSGF steering committee
+  role: Committee member
   type: [external]
 -
   when: 2026
